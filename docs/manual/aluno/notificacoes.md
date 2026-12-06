@@ -14,3 +14,7 @@ O sistema avisa quando algo acontece nas suas solicitações: mudança de status
 - **Marcar todas como lidas** zera o contador.
 
 Para deixar de receber avisos na plataforma, desligue **Notificações na plataforma** em [Configurações](./meus-dados-e-configuracoes.md#configurações).
+
+## Avisos por e-mail
+
+Se quiser receber os avisos também por e-mail, ligue **Notificações por e-mail** em [Configurações](./meus-dados-e-configuracoes.md#configurações). O aviso vai para o seu **e-mail pessoal** (ou, se não houver, para o educacional). Essa opção vem **desligada**, e funciona mesmo que os avisos na plataforma estejam desligados.

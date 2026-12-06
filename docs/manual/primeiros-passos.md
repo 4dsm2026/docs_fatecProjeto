@@ -23,7 +23,7 @@ Depois de **5 senhas erradas seguidas**, a conta fica bloqueada por **15 minutos
 
 ## Primeiro acesso
 
-Contas novas recebem uma **senha temporária**. No primeiro login com ela, o sistema pede a troca da senha antes de liberar o acesso.
+Contas novas recebem por e-mail um **link de primeiro acesso** (válido por 24 horas) ou uma **senha temporária** passada pela secretaria. Ao abrir o link, ou no primeiro login com a senha temporária, o sistema pede uma senha nova antes de liberar o acesso.
 
 ![Tela de primeiro acesso](https://res.cloudinary.com/vslablah/image/upload/f_auto,q_auto/aluno-02-primeiro-acesso)
 
