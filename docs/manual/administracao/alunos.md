@@ -15,7 +15,7 @@ Em **Gerenciar Alunos** ficam todos os alunos com acesso ao portal.
 
 ## Cadastrar um aluno
 
-Clique em **Cadastrar aluno** e preencha os dados. O aluno recebe uma **senha temporária** e precisa trocá-la no [primeiro acesso](../primeiros-passos.md#primeiro-acesso).
+Clique em **Cadastrar aluno** e preencha os dados. Ao salvar um aluno ativo com RA, o sistema envia ao e-mail dele (pessoal ou, se não houver, educacional) o **link de primeiro acesso**, válido por 24 horas, para ele criar a própria senha. Veja [primeiro acesso](../primeiros-passos.md#primeiro-acesso).
 
 ## Importar vários alunos
 

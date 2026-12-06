@@ -29,7 +29,10 @@ Depois de editar, clique em **Salvar alterações**.
 ![Configurações](https://res.cloudinary.com/vslablah/image/upload/f_auto,q_auto/aluno-17-configuracoes)
 
 - **Tema**: claro ou escuro. Vale só para o navegador em que você escolheu.
-- **Notificações na plataforma**: liga ou desliga os avisos do sino. Essa escolha fica salva na sua conta.
+- **Notificações na plataforma**: liga ou desliga os avisos do sino.
+- **Notificações por e-mail**: envia os avisos também para o seu e-mail. Vem desligada.
+
+As duas escolhas de notificação ficam salvas na sua conta e valem em qualquer aparelho.
 - **Restaurar** volta ao padrão; **Salvar alterações** aplica.
 
 ## Ajuda / FAQ

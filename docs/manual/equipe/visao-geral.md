@@ -42,6 +42,8 @@ O menu é o mesmo para todos. O que cada perfil pode fazer em cada tela está em
 
 O **sino**, no canto superior direito, avisa sobre chamados novos, mensagens e anexos **dos chamados do seu setor** ou **atribuídos a você**. Em **Notificações** (página *Novidades e alertas*) fica a lista completa, com **Marcar todas como lidas**.
 
+Na mesma página, a chave **Notificações por e-mail** envia esses avisos também para o seu e-mail. Ela vem desligada e é salva assim que você clica.
+
 :::caution Chamados sem setor não geram aviso para a equipe
 Se o chamado foi aberto sem setor (veja [como o chamado chega ao setor](../administracao/setores.md#como-o-chamado-chega-ao-setor)), ninguém da equipe é notificado. Confira a lista **Todos os Chamados** com frequência.
 :::
